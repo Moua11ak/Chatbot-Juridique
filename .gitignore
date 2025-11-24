@@ -8,6 +8,13 @@ __pycache__/
 dist/
 build/
 
+# Virtual Environments
+venv/
+.env/
+.envs/
+env/
+.venv/
+
 # Logs
 logs/*.log
 

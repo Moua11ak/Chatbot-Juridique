@@ -199,7 +199,7 @@
 
 #### 1. Traiter Tous les Documents ⚠️
 ```bash
-cd "/mnt/c/Users/SEMAH KADRI/OneDrive - Value Digital Services/Bureau/Graph"
+cd "/Bureau/Graph"
 python main.py --step process
 python main.py --step graph
 python main.py --step index
@@ -320,7 +320,7 @@ Graph/
 ### 1. Finaliser le Traitement (OBLIGATOIRE)
 ```bash
 # Aller dans le projet
-cd "/mnt/c/Users/SEMAH KADRI/OneDrive - Value Digital Services/Bureau/Graph"
+cd "/Bureau/Graph"
 
 # Activer l'environnement
 venv\Scripts\activate
@@ -434,6 +434,3 @@ Le projet est **95% complet** et **fonctionnel**.
 
 ---
 
-**Date de création**: 2025-11-23
-**Version**: 1.0
-**Statut**: ✅ PRÊT (après finalisation du processing)

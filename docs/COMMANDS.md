@@ -16,7 +16,7 @@
 ### Étape 1: Créer l'Environnement Virtuel
 ```bash
 # Naviguer vers le projet
-cd "/mnt/c/Users/SEMAH KADRI/OneDrive - Value Digital Services/Bureau/Graph"
+cd "Bureau/Graph"
 
 # Créer l'environnement virtuel
 python -m venv venv
