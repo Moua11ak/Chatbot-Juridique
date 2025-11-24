@@ -1,0 +1,322 @@
+
+================================================================================
+🚀 LEGAL AI CHATBOT - COMPREHENSIVE PERFORMANCE TEST
+================================================================================
+
+📦 Initializing Graph-RAG System...
+10:03:28 | INFO     | Initializing NLP models...
+No sentence-transformers model found with name nlpaueb/legal-bert-base-uncased. Creating a new one with MEAN pooling.
+10:03:37 | INFO     | Loaded SentenceTransformer model
+10:03:37 | INFO     | NLP Processor initialized on cpu
+10:03:37 | INFO     | Knowledge Graph initialized
+10:03:37 | INFO     | Graph loaded from C:\Users\SEMAH KADRI\OneDrive - Value Digital Services\Bureau\Graph\data\graphs\legal_knowledge_graph.pkl
+10:03:37 | INFO     | Graph-RAG System initialized
+📊 Loading FAISS index...
+10:03:38 | INFO     | FAISS index loaded: 10 documents
+✅ System ready! 10 documents loaded
+
+
+################################################################################
+TEST 1/4
+################################################################################
+
+================================================================================
+🔍 QUERY: How is personal data defined in EU law?
+================================================================================
+10:03:38 | INFO     | Answering query: How is personal data defined in EU law?
+10:03:44 | INFO     | Retrieved 5 documents (with intelligent re-ranking)
+10:03:44 | INFO     | Top document: 32016R0679 (score: 1.0648 (+0.30))
+10:03:44 | INFO     | Expanded to 6 documents with graph context
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 4 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 3 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 (extracted 2 key paragraphs)
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:44 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:45 | INFO     | Loading QA model (RoBERTa-SQuAD2) with optimizations...
+10:03:50 | SUCCESS  | ✓ QA model loaded successfully on CPU
+10:03:50 | WARNING  | ⚠️ QA model found no answers. Using smart extraction fallback.
+10:03:51 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 12.96 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+However, public authorities which may receive personal data in the framework of a particular inquiry in accordance with Union or Member State law shall not be regarded as recipients; the processing of those data by those public authorities shall be in compliance with the applicable data protection rules according to the purposes of the processing; (10) ‘third party’ means a natural or legal person, public authority, agency or body other than the data subject, controller, processor and persons who, under the direct authority of the controller or processor, are authorised to process personal data; (11) ‘consent’ of the data subject means any freely given, specific, informed and unambiguous indication of the data subject's wishes by which he or she, by a statement or by a clear affirmative action, signifies agreement to the processing of personal data relating to him or her; (12) ‘personal data breach’ means a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed; (13) ‘genetic data’ means personal data relating to the inherited or acquired genetic characteristics of a natural person which give unique information about the physiology or the health of that natural person and which result, in particular, from an analysis of a biological sample from the natural person in question; (14) ‘biometric data’ means personal data resulting from specific technical processing relating to the physical, physiological or behavioural characteristics of a natural person, which allow or confirm the unique identification of that natural person, such as facial images or dactyloscopic data; (15) ‘data concerning health’ means personal data related to the physical or mental health of a natural person, including the provision of health care services, which reveal information about his or her health status; (16) ‘main establishment’ means: (a) as regards a controller with establishments in more than one Member State, the place of its central administration in the Union, unless the decisions on the purposes and means of the processing of personal data are taken in another establishment of the controller in the Union and the latter establishment has the power to have such decisions implemented, in which case the establishment having taken such decisions is to be considered to be the main establishment; (b) as regards a processor with establishments in more than one Member State, the place of its central administration in the Union, or, if the processor has no central administration in the Union, the establishment of the processor in the Union where the main processing activities in the context of the activities of an establishment of the processor take place to the extent that the processor is subject to specific obligations under this Regulation; (17) ‘representative’ means a natural or legal person established in the Union who, designated by the controller or processor in writing pursuant to Article 27, represents the controller or processor with regard to their respective obligations under this Regulation; (18) ‘enterprise’ means a natural or legal person engaged in an economic activity, irrespective of its legal form, including partnerships or associations regularly engaged in an economic activity; (19) ‘group of undertakings’ means a controlling undertaking and its controlled undertakings; (20) ‘binding corporate rules’ means personal data protection policies which are adhered to by a controller or processor established on the territory of a Member State for transfers or a set of transfers of personal data to a controller or processor in one or more third countries within a group of undertakings, or group of enterprises engaged in a joint economic activity; (21) ‘supervisory authority’ means an independent public authority which is established by a Member State pursuant to Article 51; (22) ‘supervisory authority concerned’ means a supervisory authority which is concerned by the processing of personal data because: (a) the controller or processor is established on the territory of the Member State of that supervisory authority; (b) data subjects residing in the Member State of that supervisory authority are substantially affected or likely to be substantially affected by the processing; or (c) a complaint has been lodged with that supervisory authority; (23) ‘cross-border processing’ means either: (a) processing of personal data which takes place in the context of the activities of establishments in more than one Member State of a controller or processor in the Union where the controller or processor is established in more than one Member State; or (b) processing of personal data which takes place in the context of the activities of a single establishment of a controller or processor in the Union but which substantially affects or is likely to substantially affect data subjects in more than one Member State. (24) ‘relevant and reasoned objection’ means an objection to a draft decision as to whether there is an infringement of this Regulation, or whether envisaged action in relation to the controller or processor complies with this Regulation, which clearly demonstrates the significance of the risks posed by the draft decision as regards the fundamental rights and freedoms of data subjects and, where applicable, the free flow of personal data within the Union; (25) ‘information society service’ means a service as defined in point (b) of Article 1(1) of Directive (EU) 2015/1535 of the European Parliament and of the Council ( 19 ) ; (26) ‘international organisation’ means an organisation and its subordinate bodies governed by public international law, or any other body which is set up by, or on the basis of, an agreement between two or more countries
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2016/679 - EN - gdpr - EUR-Lex
+     CELEX: 32016R0679 | Relevance: 106.5%
+     Size: 2576901 chars
+  2. 31995L0046
+     CELEX: 31995L0046 | Relevance: 90.7%
+     Size: 395779 chars
+  3. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 81.4%
+     Size: 267404 chars
+  4. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 79.6%
+     Size: 630536 chars
+  5. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 79.5%
+     Size: 1742324 chars
+
+✅ EVALUATION:
+   Speed: ⚠️ SLOW (13.0s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 3/5 found ['personal', 'data', 'relating']
+
+
+################################################################################
+TEST 2/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What are the GDPR penalties?
+================================================================================
+10:03:52 | INFO     | Answering query: What are the GDPR penalties?
+10:03:54 | INFO     | Retrieved 5 documents (with intelligent re-ranking)
+10:03:54 | INFO     | Top document: 32016R0679 (score: 1.0225 (+0.40))
+10:03:54 | INFO     | Expanded to 6 documents with graph context
+10:03:54 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:54 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:54 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:55 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 (extracted 1 key paragraphs)
+10:03:55 | INFO     | 📌 Targeted Article 83 (extracted 2 key paragraphs)
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | INFO     | 📌 Targeted Article 83 for query keywords
+10:03:55 | WARNING  | ⚠️ QA model found no answers. Using smart extraction fallback.
+10:03:55 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 3.87 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+This is of particular relevance in situations where the proliferation of actors and the technological complexity of practice make it difficult for the data subject to know and understand whether, by whom and for what purpose personal data relating to him or her are being collected, such as in the case of online advertising
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2016/679 - EN - gdpr - EUR-Lex
+     CELEX: 32016R0679 | Relevance: 102.3%
+     Size: 2576901 chars
+  2. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 70.7%
+     Size: 267404 chars
+  3. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 70.1%
+     Size: 1742324 chars
+  4. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 69.9%
+     Size: 630536 chars
+  5. Regulation - 2022/2065 - EN - DSA - EUR-Lex
+     CELEX: 32022R2065 | Relevance: 67.7%
+     Size: 3066879 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (3.9s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 0/5 found []
+
+
+################################################################################
+TEST 3/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What rights do data subjects have?
+================================================================================
+10:03:56 | INFO     | Answering query: What rights do data subjects have?
+10:03:59 | INFO     | Retrieved 5 documents (with intelligent re-ranking)
+10:03:59 | INFO     | Top document: 32016R0679 (score: 1.0189 (+0.30))
+10:03:59 | INFO     | Expanded to 6 documents with graph context
+10:04:00 | WARNING  | ⚠️ QA model found no answers. Using smart extraction fallback.
+10:04:00 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 3.69 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+Transfers may also be carried out by public authorities or bodies with public authorities or bodies in third countries or with international organisations with corresponding duties or functions, including on the basis of provisions to be inserted into administrative arrangements, such as a memorandum of understanding, providing for enforceable and effective rights for data subjects
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2016/679 - EN - gdpr - EUR-Lex
+     CELEX: 32016R0679 | Relevance: 101.9%
+     Size: 2576901 chars
+  2. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 75.6%
+     Size: 267404 chars
+  3. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 75.4%
+     Size: 1742324 chars
+  4. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 75.3%
+     Size: 630536 chars
+  5. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 73.2%
+     Size: 134766 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (3.7s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 2/5 found ['right', 'subject']
+
+
+################################################################################
+TEST 4/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What is the Digital Services Act?
+================================================================================
+10:04:01 | INFO     | Answering query: What is the Digital Services Act?
+10:04:04 | INFO     | Retrieved 5 documents (with intelligent re-ranking)
+10:04:04 | INFO     | Top document: 32022R2065 (score: 0.8250 (+0.15))
+10:04:04 | INFO     | Expanded to 7 documents with graph context
+10:04:26 | SUCCESS  | ✓ QA model found answer (confidence: 0.53)
+10:04:26 | SUCCESS  | ✓ Answer generated (confidence: 0.53)
+
+⏱️  Response Time: 25.10 seconds
+📊 Confidence: 53%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+Directive 2000/31/EC
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2022/2065 - EN - DSA - EUR-Lex
+     CELEX: 32022R2065 | Relevance: 82.5%
+     Size: 3066879 chars
+  2. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 69.1%
+     Size: 267404 chars
+  3. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 67.7%
+     Size: 1742324 chars
+  4. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 67.5%
+     Size: 630536 chars
+  5. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 65.4%
+     Size: 134766 chars
+
+✅ EVALUATION:
+   Speed: ⚠️ SLOW (25.1s)
+   Quality: ⚠️ MEDIUM (53%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 0/4 found []
+
+
+================================================================================
+📊 FINAL PERFORMANCE SUMMARY
+================================================================================
+
+✅ Successful Queries: 4/4
+⏱️  Average Response Time: 11.41 seconds
+📊 Average Confidence: 73%
+📚 Average Sources per Query: 5.0
+
+🎯 PERFORMANCE RATING:
+   Speed: ✅ GOOD (11.4s avg)
+   Quality: ✅ GOOD (73% avg)
+   Sources: ✅ GOOD (5.0 avg)
+
+================================================================================
+✅ TEST COMPLETE
+================================================================================
+

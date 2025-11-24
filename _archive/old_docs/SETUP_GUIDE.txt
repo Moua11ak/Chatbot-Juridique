@@ -1,0 +1,180 @@
+================================================================================
+LEGAL DOCUMENT CLASSIFICATION & GRAPH-RAG SYSTEM
+Complete Setup & Installation Guide
+================================================================================
+
+STEP 1: INSTALL REQUIREMENTS
+----------------------------
+cd Graph
+./venv/Scripts/python.exe -m pip install -r requirements.txt
+
+This installs:
+- Dash web framework
+- NLP models (transformers, sentence-transformers)
+- Graph tools (networkx, faiss)
+- Document processing (beautifulsoup4, requests)
+
+Time: ~5-10 minutes
+Size: ~2-3 GB
+
+
+STEP 2: FETCH REAL DATA
+----------------------------
+python eurlex_fetcher_real.py
+
+OR run full pipeline:
+python main.py --full --max-docs 10
+
+This:
+- Queries EUR-Lex SPARQL endpoint
+- Fetches real EU legal documents
+- Processes with Legal-BERT
+- Builds knowledge graph
+- Creates FAISS index
+
+Time: ~2-3 minutes for 10 documents
+Output: data/raw/*.json, data/processed/*.json
+
+
+STEP 3: LAUNCH WEB INTERFACE
+----------------------------
+python app.py
+
+Then open browser:
+http://localhost:8050
+
+Features:
+- Interactive chat interface
+- Real-time QA system
+- Knowledge graph visualization
+- Confidence scoring
+
+
+QUICK TEST
+----------------------------
+# Test 1: Check installation
+python -c "import dash, transformers, networkx; print('OK')"
+
+# Test 2: Test fetcher
+python -c "from eurlex_fetcher_real import RealEURLexFetcher; print('OK')"
+
+# Test 3: Test RAG
+python -c "from graph_rag import GraphRAGSystem; print('OK')"
+
+# Test 4: Launch app
+python app.py
+# Visit http://localhost:8050
+
+
+TROUBLESHOOTING
+----------------------------
+Issue: "ModuleNotFoundError: No module named 'dash'"
+Fix: pip install -r requirements.txt
+
+Issue: "No data found"
+Fix: python main.py --full --max-docs 5
+
+Issue: "Port 8050 in use"
+Fix: Edit app.py line 394, change port to 8051
+
+Issue: "CUDA error" 
+Fix: System uses CPU by default, ignore this warning
+
+
+FILE STRUCTURE
+----------------------------
+Graph/
+├── app.py                      # Dash web interface
+├── main.py                     # Pipeline orchestrator
+├── eurlex_fetcher_real.py      # Real data fetcher
+├── nlp_processor.py            # NLP processing
+├── graph_builder.py            # Knowledge graph
+├── graph_rag.py                # RAG Q&A system
+├── chatbot.py                  # CLI chatbot
+├── config.py                   # Configuration
+├── requirements.txt            # Dependencies
+├── data/
+│   ├── raw/                    # Fetched documents
+│   ├── processed/              # NLP processed
+│   ├── graphs/                 # Knowledge graph
+│   └── embeddings/             # FAISS index
+└── venv/                       # Virtual environment
+
+
+COMMANDS CHEAT SHEET
+----------------------------
+# Install everything
+pip install -r requirements.txt
+
+# Fetch 5 documents
+python main.py --full --max-docs 5
+
+# Fetch 20 documents
+python main.py --full --max-docs 20
+
+# Just chatbot (CLI)
+python main.py --step chatbot
+
+# Web interface
+python app.py
+
+# Test system
+python test_system.py
+
+# Clean and restart
+rm -rf data/raw/* data/processed/* data/embeddings/* data/graphs/*
+python main.py --full --max-docs 10
+
+
+PERFORMANCE EXPECTATIONS
+----------------------------
+- SPARQL query: 2-3 seconds
+- Document fetch: 2-3 seconds per document
+- NLP processing: 3-5 seconds per document
+- Graph building: <1 second for 10 documents
+- FAISS index: <1 second
+- First QA query: 5-7 seconds (loads model)
+- Subsequent queries: 2-3 seconds
+- Web interface load: <2 seconds
+
+
+SYSTEM REQUIREMENTS
+----------------------------
+- Python 3.8+
+- RAM: 4GB minimum, 8GB recommended
+- Disk: 5GB for models and data
+- Network: Required for EUR-Lex fetching
+- OS: Windows/Linux/Mac
+
+
+SUCCESS INDICATORS
+----------------------------
+✓ pip install completes without errors
+✓ EUR-Lex SPARQL returns documents
+✓ Documents saved in data/raw/
+✓ NLP processing completes
+✓ Knowledge graph built
+✓ Web interface opens in browser
+✓ Questions get answers with confidence scores
+✓ Graph visualization displays
+
+
+NEXT STEPS AFTER SETUP
+----------------------------
+1. Launch web app: python app.py
+2. Open http://localhost:8050
+3. Try example questions
+4. View knowledge graph
+5. Show to teacher
+6. Optionally fetch more documents
+
+
+SUPPORT
+----------------------------
+Check these files for help:
+- REAL_DATA_SOLUTION.md - Technical implementation
+- IMPROVEMENTS_SUMMARY.md - System improvements
+- QUICK_START.md - Quick reference
+
+All systems operational!
+================================================================================

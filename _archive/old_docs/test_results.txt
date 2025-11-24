@@ -1,0 +1,218 @@
+
+================================================================================
+🚀 LEGAL AI CHATBOT - COMPREHENSIVE PERFORMANCE TEST
+================================================================================
+
+📦 Initializing Graph-RAG System...
+09:30:15 | INFO     | Initializing NLP models...
+No sentence-transformers model found with name nlpaueb/legal-bert-base-uncased. Creating a new one with MEAN pooling.
+09:30:18 | INFO     | Loaded SentenceTransformer model
+09:30:18 | INFO     | NLP Processor initialized on cpu
+09:30:18 | INFO     | Knowledge Graph initialized
+09:30:18 | INFO     | Graph loaded from C:\Users\SEMAH KADRI\OneDrive - Value Digital Services\Bureau\Graph\data\graphs\legal_knowledge_graph.pkl
+09:30:18 | INFO     | Graph-RAG System initialized
+📊 Loading FAISS index...
+09:30:18 | INFO     | FAISS index loaded: 10 documents
+✅ System ready! 10 documents loaded
+
+
+################################################################################
+TEST 1/4
+################################################################################
+
+================================================================================
+🔍 QUERY: How is personal data defined in EU law?
+================================================================================
+09:30:18 | INFO     | Answering query: How is personal data defined in EU law?
+09:30:20 | INFO     | Retrieved 5 documents for query
+09:30:20 | INFO     | Expanded to 7 documents with graph context
+09:30:20 | INFO     | Loading QA model (RoBERTa-SQuAD2) with optimizations...
+09:30:22 | SUCCESS  | ✓ QA model loaded successfully on CPU
+09:30:22 | INFO     | No confident answer from QA model, using extraction fallback
+09:30:22 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 3.85 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+Article 3 Definitions For the purposes of this Regulation, the following definitions apply: (1) ‘data’ means data other than personal data as defined in point (1) of Article 4 of Regulation (EU) 2016/679; (2) ‘processing’ means any operation or set of operations which is performed on data or on sets of data in electronic format, whether or not by automated means, such as collection, recording, organisation, structuring, storage, adaptation or alteration, retrieval, consultation, use, disclosure by transmission, dissemination or otherwise making available, alignment or combination, restriction, erasure or destruction; (3) ‘draft act’ means a text drafted for the purpose of being enacted as a law, regulation or administrative provision of a general nature, the text being at the stage of preparation at which substantive amendments can still be made; (4) ‘service provider’ means a natural or legal person who provides data processing services; (5) ‘data localisation requirement’ means any obligation, prohibition, condition, limit or other requirement provided for in the laws, regulations or administrative provisions of a Member State or resulting from general and consistent administrative practices in a Member State and in bodies governed by public law, including in the field of public procurement, without prejudice to Directive 2014/24/EU, which imposes the processing of data in the territory of a specific Member State or hinders the processing of data in any other Member State; (6) ‘competent authority’ means an authority of a Member State or any other entity authorised by national law to perform a public function or to exercise official authority, that has the power to obtain access to data processed by a natural or legal person for the performance of its official duties, as provided for by Union or national law; (7) ‘user’ means a natural or legal person, including a public authority or a body governed by public law, using or requesting a data processing service; (8) ‘professional user’ means a natural or legal person, including a public authority or a body governed by public law, using or requesting a data processing service for purposes related to its trade, business, craft, profession or task
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 81.4%
+     Size: 267404 chars
+  2. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 79.6%
+     Size: 630536 chars
+  3. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 79.5%
+     Size: 1742324 chars
+  4. Regulation - 2022/2065 - EN - DSA - EUR-Lex
+     CELEX: 32022R2065 | Relevance: 78.6%
+     Size: 3066879 chars
+  5. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 77.4%
+     Size: 134766 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (3.8s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 2/5 found ['personal', 'data']
+
+
+################################################################################
+TEST 2/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What are the GDPR penalties?
+================================================================================
+09:30:23 | INFO     | Answering query: What are the GDPR penalties?
+09:30:23 | INFO     | Retrieved 5 documents for query
+09:30:23 | INFO     | Expanded to 7 documents with graph context
+09:30:23 | INFO     | No confident answer from QA model, using extraction fallback
+09:30:23 | SUCCESS  | ✓ Answer generated (confidence: 0.62)
+
+⏱️  Response Time: 0.15 seconds
+📊 Confidence: 62%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+At the same time, the rapid development of the data economy and emerging technologies such as Artificial Intelligence, Internet of Things products and services, autonomous systems, and 5G are raising novel legal issues surrounding questions of access to and reuse of data, liability, ethics and solidarity
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 70.7%
+     Size: 267404 chars
+  2. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 70.1%
+     Size: 1742324 chars
+  3. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 69.9%
+     Size: 630536 chars
+  4. Regulation - 2022/2065 - EN - DSA - EUR-Lex
+     CELEX: 32022R2065 | Relevance: 67.7%
+     Size: 3066879 chars
+  5. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 66.6%
+     Size: 134766 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (0.1s)
+   Quality: ⚠️ MEDIUM (62%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 0/5 found []
+
+
+################################################################################
+TEST 3/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What rights do data subjects have?
+================================================================================
+09:30:24 | INFO     | Answering query: What rights do data subjects have?
+09:30:25 | INFO     | Retrieved 5 documents for query
+09:30:25 | INFO     | Expanded to 7 documents with graph context
+09:30:25 | INFO     | No confident answer from QA model, using extraction fallback
+09:30:25 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 0.20 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+At the same time, the rapid development of the data economy and emerging technologies such as Artificial Intelligence, Internet of Things products and services, autonomous systems, and 5G are raising novel legal issues surrounding questions of access to and reuse of data, liability, ethics and solidarity
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 75.6%
+     Size: 267404 chars
+  2. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 75.4%
+     Size: 1742324 chars
+  3. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 75.3%
+     Size: 630536 chars
+  4. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 73.2%
+     Size: 134766 chars
+  5. Regulation - 2019/1157 - EN - EUR-Lex
+     CELEX: 32019R1157 | Relevance: 72.9%
+     Size: 300376 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (0.2s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 1/5 found ['access']
+
+
+################################################################################
+TEST 4/4
+################################################################################
+
+================================================================================
+🔍 QUERY: What is the Digital Services Act?
+================================================================================
+09:30:26 | INFO     | Answering query: What is the Digital Services Act?
+09:30:26 | INFO     | Retrieved 5 documents for query
+09:30:26 | INFO     | Expanded to 7 documents with graph context
+09:30:26 | INFO     | No confident answer from QA model, using extraction fallback
+09:30:26 | SUCCESS  | ✓ Answer generated (confidence: 0.80)
+
+⏱️  Response Time: 0.18 seconds
+📊 Confidence: 80%
+
+📝 ANSWER:
+--------------------------------------------------------------------------------
+For the purposes of this Regulation, the definition of core platform services should be technology neutral and should be understood to encompass those provided on or through various means or devices, such as connected TV or embedded digital services in vehicles
+--------------------------------------------------------------------------------
+
+📚 SOURCES (5 documents):
+  1. Regulation - 2018/1807 - EN - EUR-Lex
+     CELEX: 32018R1807 | Relevance: 69.1%
+     Size: 267404 chars
+  2. Regulation - 2022/1925 - EN - EUR-Lex
+     CELEX: 32022R1925 | Relevance: 67.7%
+     Size: 1742324 chars
+  3. Regulation - 2022/2065 - EN - DSA - EUR-Lex
+     CELEX: 32022R2065 | Relevance: 67.5%
+     Size: 3066879 chars
+  4. Regulation - 2019/1150 - EN - p2b regulation - EUR-Lex
+     CELEX: 32019R1150 | Relevance: 67.5%
+     Size: 630536 chars
+  5. Regulation - 2020/1043 - EN - EUR-Lex
+     CELEX: 32020R1043 | Relevance: 65.4%
+     Size: 134766 chars
+
+✅ EVALUATION:
+   Speed: ⚡ FAST (0.2s)
+   Quality: ✅ HIGH (80%)
+   Sources: ✅ GOOD (5 docs)
+   Keywords: 3/4 found ['digital', 'services', 'platform']
+
+
+================================================================================
+📊 FINAL PERFORMANCE SUMMARY
+================================================================================
+
+✅ Successful Queries: 4/4
+⏱️  Average Response Time: 1.09 seconds
+📊 Average Confidence: 76%
+📚 Average Sources per Query: 5.0
+
+🎯 PERFORMANCE RATING:
+   Speed: ⚡ EXCELLENT (1.1s avg)
+   Quality: ⚡ EXCELLENT (76% avg)
+   Sources: ✅ GOOD (5.0 avg)
+
+================================================================================
+✅ TEST COMPLETE
+================================================================================
+

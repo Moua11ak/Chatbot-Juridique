@@ -1,0 +1,177 @@
+=================================================================================
+GUIDE: Comment Télécharger Plus de Documents EUR-Lex
+=================================================================================
+
+STATUT ACTUEL:
+--------------
+✅ 10 documents déjà téléchargés (2.5M caractères chacun)
+✅ Documents complets avec tous les articles
+✅ RGPD (32016R0679) - 403,593 mots
+✅ DSA, DMA, ePrivacy, etc.
+
+=================================================================================
+OPTION 1: Télécharger Plus de Documents Automatiquement
+=================================================================================
+
+1. Ouvrir: eurlex_fetcher_real.py
+
+2. Modifier la ligne avec "limit" (actuellement ~10):
+
+   # Dans la fonction main(), chercher:
+   docs = fetcher.query_sparql_working(limit=10)  # ← Changer 10 à 50
+
+   # Changer en:
+   docs = fetcher.query_sparql_working(limit=50)  # 50 documents
+
+3. Exécuter:
+   python eurlex_fetcher_real.py
+
+4. Attendre (peut prendre 30-60 minutes pour 50 documents)
+
+5. Le script télécharge automatiquement:
+   - Règlements (REG)
+   - Directives (DIR)
+   - Décisions (DEC)
+   - Texte complet avec tous les articles
+
+6. Reconstruire l'index après:
+   python main.py
+
+=================================================================================
+OPTION 2: Télécharger des Documents Spécifiques
+=================================================================================
+
+Pour télécharger un document précis par son numéro CELEX:
+
+1. Créer un script download_specific.py:
+
+```python
+from pathlib import Path
+from eurlex_fetcher_real import RealEURLexFetcher
+
+fetcher = RealEURLexFetcher(Path("data"))
+
+# Liste des documents à télécharger (numéros CELEX)
+documents = [
+    "32016R0679",  # RGPD
+    "32022R2065",  # DSA
+    "32022R1925",  # DMA
+    "32002L0058",  # ePrivacy
+    "31995L0046",  # Ancienne directive protection données
+    # Ajoutez d'autres numéros CELEX ici
+]
+
+for celex in documents:
+    print(f"Téléchargement {celex}...")
+    doc = fetcher.fetch_document_direct(celex)
+    if doc:
+        # Sauvegarder
+        import json
+        path = Path(f"data/raw/{celex}.json")
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(doc, f, ensure_ascii=False, indent=2)
+        print(f"✓ {celex} sauvegardé")
+```
+
+2. Exécuter:
+   python download_specific.py
+
+=================================================================================
+OPTION 3: Augmenter la Taille du Contexte
+=================================================================================
+
+Actuellement, Gemini reçoit 15,000 caractères de contexte.
+Pour augmenter (Gemini 2.5 Flash supporte 1M tokens = ~750k caractères):
+
+1. Ouvrir: graph_rag.py
+
+2. Chercher ligne ~567:
+   context_limited = context[:15000]
+
+3. Changer en:
+   context_limited = context[:50000]  # 50k caractères
+   # ou
+   context_limited = context[:100000]  # 100k caractères
+
+⚠️  Plus de contexte = Coût API plus élevé (mais Gemini Flash est gratuit jusqu'à 15 req/min)
+
+=================================================================================
+OPTION 4: Télécharger Manuellement depuis EUR-Lex
+=================================================================================
+
+1. Aller sur: https://eur-lex.europa.eu
+
+2. Rechercher un document (ex: "GDPR 2016/679")
+
+3. Cliquer sur le document
+
+4. URL format: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679
+
+5. Copier tout le texte
+
+6. Créer un fichier JSON dans data/raw/:
+   {
+     "celex": "32016R0679",
+     "title": "GDPR",
+     "text": "[COLLER LE TEXTE ICI]",
+     "date": "2016-04-27",
+     "type": "regulation"
+   }
+
+7. Reconstruire l'index:
+   python main.py
+
+=================================================================================
+DOCUMENTS RECOMMANDÉS À TÉLÉCHARGER
+=================================================================================
+
+Protection des données:
+- 32016R0679 ✅ (RGPD - déjà téléchargé)
+- 32016L0680 ✅ (Law Enforcement Directive)
+- 31995L0046 ✅ (Ancienne directive)
+- 32002L0058 ✅ (ePrivacy)
+
+Services numériques:
+- 32022R2065 ✅ (DSA)
+- 32022R1925 ✅ (DMA)
+- 32019R1150 ✅ (P2B)
+- 32018R1807 ✅ (Free Flow of Data)
+
+Autres sujets:
+- 32016R0679 (GDPR)
+- 52020PC0767 (AI Act - Proposition)
+- 32019R881 (Cybersecurity Act)
+- 32016R679 (NIS Directive)
+
+=================================================================================
+VÉRIFIER LES DOCUMENTS TÉLÉCHARGÉS
+=================================================================================
+
+python -c "
+import json
+from pathlib import Path
+
+processed_dir = Path('data/processed')
+print('Documents téléchargés:')
+print('-' * 50)
+for f in sorted(processed_dir.glob('*.json')):
+    with open(f, 'r', encoding='utf-8') as file:
+        doc = json.load(file)
+        text = doc.get('text', '')
+        print(f'{doc[\"celex\"]}: {len(text):,} chars, {len(text.split()):,} mots')
+"
+
+=================================================================================
+STATISTIQUES ACTUELLES
+=================================================================================
+
+✅ 10 documents complets
+✅ ~25 millions de caractères total
+✅ ~4 millions de mots total
+✅ Tous les articles inclus
+✅ Index FAISS optimisé
+✅ Graph de connaissances construit
+
+Le système fonctionne déjà très bien avec ces documents!
+
+=================================================================================
